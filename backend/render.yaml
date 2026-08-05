@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: ai-resume-analyzer-backend
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python -m flask --app app.py run --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: JWT_SECRET
+        generateValue: true
+      - key: GEMINI_API_KEY
+        sync: false
