@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+env/
+venv/
+.env
+
+# Node
+node_modules/
+dist/
+
+# Uploads
+backend/uploads/
+
+# Mock database (contains user data, do not commit)
+backend/mock_db.json
+
+# OS
+.DS_Store
+Thumbs.db
